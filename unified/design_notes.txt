@@ -1,0 +1,39 @@
+﻿SUPER INTERACTIVE — Design Notes
+=================================================
+
+Theme: Dark Cosmic (deep purple-black gradient)
+Primary Font: Syne (headings) + Space Grotesk (body)
+Color Palette: Purple #8b5cf6, Pink #ec4899, Cyan #06b6d4
+
+WHAT WAS PRESERVED FROM MAIN_PROJECT:
+- All 10 sections: Navbar, Hero, About, Events, Schedule, Speakers, Sponsors, Register, Footer
+- Food stalls with 6 stalls + 6 menu modals
+- Cart system with toast notifications + cart modal
+- Registration form with custom dropdown, localStorage → receipt redirect
+- Receipt page (registration and food order)
+- Events page with all 15 events
+- Sponsor drag + page-scroll-linked scroll
+- Schedule click-expand with timeline
+- Speaker cards linking to detail pages
+- Social media links in speakers and footer
+
+INTERACTION ENHANCEMENTS:
+1. CUSTOM CURSOR GLOW - 400px radial gradient tracks the mouse
+2. SCROLL PROGRESS BAR - thin gradient bar at very top
+3. PARALLAX HERO BACKGROUND - moves at 35% of scroll speed
+4. PARTICLE SYSTEM (JS) - 30 colored floating particles in hero
+5. TYPING ANIMATION - hero tagline types out letter by letter
+6. AOS (Intersection Observer) - all sections/cards fade/slide in on scroll
+7. ANIMATED COUNTERS - stats count up from 0 when visible
+8. 3D TILT CARDS - mousemove creates perspective tilt on all cards
+9. RIPPLE EFFECT - click ripple on all buttons
+10. MAGNETIC BUTTONS - cursor attraction on hover
+11. SCHEDULE SEQUENTIAL TIMELINE - items animate in with stagger delay
+12. NAVBAR ACTIVE LINK - highlights current section while scrolling
+13. NAVBAR SHRINK - reduces height + adds background on scroll
+14. PARALLAX SCROLLING - hero background layers move independently
+
+HOW IT DIFFERS FROM MEDIUM/LOW:
+- Fullest animation suite (all 14 enhancement types)
+- Custom cursor replaces system cursor
+- Most performant effects are hardware accelerated
